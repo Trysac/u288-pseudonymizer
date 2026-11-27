@@ -12,8 +12,10 @@ vault.
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-pseudonymizer
+pip install "git+https://github.com/Trysac/u288-pseudonymizer"
 ```
 
 ## Usage
